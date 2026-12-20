@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Vamos! 跟著歌曲學西語</title>
+  <style>
+    :root {
+      --bg: #b9ccb9;
+      --surface: #c8d8c8;
+      --card: #d6e4d6;
+      --forest: #124029;
+      --forest-dark: #0c2e1d;
+      --accent: #c99b5b;
+      --text: #163022;
+      --muted: #3e5c4b;
+      --border: rgba(18, 64, 41, 0.16);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--forest);
+      color: #f3f7f2;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+    .brand { font-size: 1.2rem; font-weight: 800; letter-spacing: 0.5px; }
+    .sub-brand { font-size: 0.85rem; opacity: 0.85; }
+    .container { max-width: 920px; margin: 22px auto 60px; padding: 0 16px; }
+    .hero {
+      background: var(--forest);
+      color: #edf3ec;
+      border-radius: 20px;
+      padding: 28px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 10px 24px rgba(18, 64, 41, 0.2);
+    }
+    .hero-kicker { color: var(--accent); font-size: 0.88rem; font-weight: 700; margin-bottom: 6px; }
+    .hero h1 { margin: 0 0 10px; font-size: 2rem; line-height: 1.25; }
+    .hero p { margin: 0; font-size: 0.96rem; opacity: 0.9; max-width: 480px; }
+    .vinyl {
+      width: 96px; height: 96px; border-radius: 50%; flex-shrink: 0;
+      background: repeating-radial-gradient(#0c2518 0 6px, #163826 6px 9px);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.28);
+    }
+    .vinyl-center {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: var(--accent); color: var(--forest-dark);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; font-weight: bold;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 24px; }
+    .pill {
+      background: rgba(18, 64, 41, 0.1);
+      color: var(--forest);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .toolbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: flex-end; gap: 14px; margin-bottom: 16px;
+    }
+    .toolbar h2 { margin: 0 0 4px; font-size: 1.35rem; color: var(--forest-dark); }
+    .toolbar-sub { font-size: 0.88rem; color: var(--muted); }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--forest-dark);
+      padding: 6px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .filter-btn.active { background: var(--forest); color: #fff; border-color: var(--forest); }
+    .search-box {
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.55);
+      color: var(--forest-dark);
+      font-size: 0.92rem;
+      min-width: 220px;
+      outline: none;
+    }
+    .count-info { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 14px;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+    .card-header {
+      padding: 18px 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .card-meta { font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; }
+    .card-title { font-size: 1.12rem; font-weight: 800; color: var(--forest-dark); margin: 0 0 4px; }
+    .card-song { font-size: 0.9rem; color: var(--muted); }
+    .card-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .done-btn {
+      border: 1px solid var(--forest);
+      background: transparent;
+      color: var(--forest);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .done-btn.checked { background: var(--forest); color: #fff; }
+    .toggle-icon { font-size: 1.1rem; font-weight: bold; color: var(--forest); }
+    .card-body { display: none; padding: 0 20px 20px; border-top: 1px solid var(--border); }
+    .card.open .card-body { display: block; }
+    .yt-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .yt-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--forest); color: #fff;
+      text-decoration: none; padding: 7px 14px;
+      border-radius: 10px; font-size: 0.86rem; font-weight: 600;
+    }
+    .yt-btn:hover { background: var(--forest-dark); }
+    .tabs { display: flex; gap: 8px; margin-bottom: 14px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .tab-btn {
+      border: none; background: rgba(18, 64, 41, 0.08); color: var(--forest-dark);
+      padding: 6px 14px; border-radius: 8px; cursor: pointer; font-size: 0.88rem; font-weight: 700;
+    }
+    .tab-btn.active { background: var(--forest); color: #fff; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .tip-box {
+      background: rgba(201, 155, 91, 0.2);
+      border-left: 4px solid var(--accent);
+      padding: 10px 14px; border-radius: 8px;
+      font-size: 0.9rem; margin: 12px 0;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.88rem; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    th { background: rgba(18, 64, 41, 0.1); color: var(--forest-dark); }
+    .lyric-item {
+      background: rgba(255,255,255,0.45);
+      border-radius: 10px; padding: 12px 14px; margin-bottom: 10px;
+    }
+    .lyric-es { font-weight: 800; color: var(--forest-dark); font-size: 1rem; }
+    .lyric-zh { font-size: 0.9rem; color: var(--text); margin: 2px 0 6px; }
+    .lyric-note { font-size: 0.84rem; color: var(--muted); }
+    .quiz-item {
+      background: rgba(255,255,255,0.45);
+      border-radius: 10px; padding: 12px 14px; margin-bottom: 10px;
+    }
+    .quiz-q { font-weight: 700; margin-bottom: 8px; }
+    .ans-btn {
+      border: 1px solid var(--forest); background: transparent; color: var(--forest);
+      padding: 4px 10px; border-radius: 8px; font-size: 0.82rem; cursor: pointer; font-weight: 600;
+    }
+    .quiz-ans {
+      display: none; margin-top: 8px; padding-top: 8px;
+      border-top: 1px dashed var(--border); font-size: 0.88rem;
+    }
+    .quiz-ans.show { display: block; }
+    .error-box {
+      background: #fff3f3; border: 1px solid #d9534f; color: #a94442;
+      padding: 16px; border-radius: 12px; font-size: 0.92rem;
+    }
+    @media (max-width: 640px) {
+      .hero { flex-direction: column; align-items: flex-start; }
+      .vinyl { display: none; }
+      .search-box { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">¡Vamos!</div>
+    <div class="sub-brand">私人西語學習筆記</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="hero-kicker">西語 × 英文 × 中文</div>
+        <h1>跟著歌曲學西語</h1>
+        <p>聽歌找句型，再把同一句話用在生活裡。最新一課排前面，之前的課也都找得到。</p>
+      </div>
+      <div class="vinyl"><div class="vinyl-center">♪</div></div>
+    </section>
+
+    <div class="pills">
+      <span class="pill">先聽歌</span>
+      <span class="pill">對照自然英文</span>
+      <span class="pill">自己作答，再展開解答</span>
+    </div>
+
+    <div class="toolbar">
+      <div>
+        <h2>課程與歌曲</h2>
+        <div class="toolbar-sub">每日課、文法類比與歌詞拆解都依日期保留。</div>
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-filter="全部">全部</button>
+          <button class="filter-btn" data-filter="第一級">第一級</button>
+          <button class="filter-btn" data-filter="第二級">第二級</button>
+          <button class="filter-btn" data-filter="第三級">第三級</button>
+          <button class="filter-btn" data-filter="未複習">未複習</button>
+        </div>
+      </div>
+      <input type="search" id="searchInput" class="search-box" placeholder="搜尋歌名、文法（如 hay、gustar）..." />
+    </div>
+
+    <div class="count-info" id="countInfo">載入教材中...</div>
+    <div id="lessonList"></div>
+  </main>
+
+  <script>
+    let lessons = [];
+    let currentFilter = '全部';
+    let searchQuery = '';
+    const STORAGE_KEY = 'vamos_spanish_done_v1';
+
+    function getDoneSet() {
+      try { return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')); }
+      catch { return new Set(); }
+    }
+    function toggleDone(id, btn) {
+      const done = getDoneSet();
+      if (done.has(id)) done.delete(id); else done.add(id);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...done]));
+      btn.classList.toggle('checked', done.has(id));
+      btn.textContent = done.has(id) ? '✓ 已複習' : '標記已複習';
+      if (currentFilter === '未複習') render();
+    }
+
+    function escapeHtml(str = '') {
+      return String(str).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    function render() {
+      const listEl = document.getElementById('lessonList');
+      const doneSet = getDoneSet();
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = lessons.filter(item => {
+        if (currentFilter === '未複習' && doneSet.has(item.id)) return false;
+        if (['第一級', '第二級', '第三級'].includes(currentFilter) && item.level !== currentFilter) return false;
+        if (!q) return true;
+        const blob = [item.title, item.song, item.artist, (item.tags || []).join(' '), item.grammar?.summary].join(' ').toLowerCase();
+        return blob.includes(q);
+      });
+
+      document.getElementById('countInfo').textContent = `共 ${filtered.length} 份教材（已複習 ${doneSet.size} / ${lessons.length}）`;
+
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="card"><div class="card-header">找不到符合條件的教材，試試看切換分類或清除搜尋字詞。</div></div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map((item, idx) => {
+        const isDone = doneSet.has(item.id);
+        const isOpen = idx === 0 ? 'open' : '';
+        const ytHtml = (item.youtube || []).map(y =>
+          `<a class="yt-btn" href="${escapeHtml(y.url)}" target="_blank" rel="noopener">▶ ${escapeHtml(y.label)}</a>`
+        ).join('');
+
+        const tableRows = (item.grammar?.table || []).map(r =>
+          `<tr><td>${escapeHtml(r.zh)}</td><td>${escapeHtml(r.en)}</td><td><strong>${escapeHtml(r.es)}</strong></td><td>${escapeHtml(r.note)}</td></tr>`
+        ).join('');
+
+        const lyricsHtml = (item.lyrics || []).map(l => `
+          <div class="lyric-item">
+            <div class="lyric-es">${escapeHtml(l.es)}</div>
+            <div class="lyric-zh">${escapeHtml(l.zh)}</div>
+            <div class="lyric-note">${escapeHtml(l.note)}</div>
+          </div>
+        `).join('');
+
+        const quizHtml = (item.quiz || []).map((qz, qi) => `
+          <div class="quiz-item">
+            <div class="quiz-q">${qi + 1}. ${escapeHtml(qz.q)}</div>
+            <button class="ans-btn" onclick="this.nextElementSibling.classList.toggle('show')">顯示 / 隱藏解答</button>
+            <div class="quiz-ans"><strong>解答：</strong>${escapeHtml(qz.a)}<br><span style="color:var(--muted)">${escapeHtml(qz.note)}</span></div>
+          </div>
+        `).join('');
+
+        return `
+          <article class="card ${isOpen}" data-id="${escapeHtml(item.id)}">
+            <div class="card-header" onclick="this.parentElement.classList.toggle('open')">
+              <div>
+                <div class="card-meta">${escapeHtml(item.date)} · ${escapeHtml(item.level || item.category)}</div>
+                <h3 class="card-title">${escapeHtml(item.title)}</h3>
+                <div class="card-song">♪ ${escapeHtml(item.song)} — ${escapeHtml(item.artist)} ｜ ${(item.tags || []).map(escapeHtml).join(' · ')}</div>
+              </div>
+              <div class="card-actions" onclick="event.stopPropagation()">
+                <button class="done-btn ${isDone ? 'checked' : ''}" onclick="toggleDone('${escapeHtml(item.id)}', this)">${isDone ? '✓ 已複習' : '標記已複習'}</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="yt-row">${ytHtml}</div>
+              <div class="tabs">
+                <button class="tab-btn active" onclick="switchTab(this, 0)">核心文法</button>
+                <button class="tab-btn" onclick="switchTab(this, 1)">精選歌詞 (${(item.lyrics || []).length})</button>
+                <button class="tab-btn" onclick="switchTab(this, 2)">互動練習 (${(item.quiz || []).length})</button>
+              </div>
+              <div class="tab-panel active">
+                <p>${escapeHtml(item.grammar?.summary)}</p>
+                ${item.grammar?.tip ? `<div class="tip-box"><strong>小撇步：</strong>${escapeHtml(item.grammar.tip)}</div>` : ''}
+                ${tableRows ? `<table><thead><tr><th>中文</th><th>英文類比</th><th>西文句型</th><th>重點</th></tr></thead><tbody>${tableRows}</tbody></table>` : ''}
+              </div>
+              <div class="tab-panel">${lyricsHtml}</div>
+              <div class="tab-panel">${quizHtml}</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function switchTab(btn, index) {
+      const body = btn.closest('.card-body');
+      body.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', i === index));
+      body.querySelectorAll('.tab-panel').forEach((p, i) => p.classList.toggle('active', i === index));
+    }
+
+    document.getElementById('filters').addEventListener('click', e => {
+      if (!e.target.matches('.filter-btn')) return;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      e.target.classList.add('active');
+      currentFilter = e.target.dataset.filter;
+      render();
+    });
+
+    document.getElementById('searchInput').addEventListener('input', e => {
+      searchQuery = e.target.value;
+      render();
+    });
+
+    fetch('./lessons.json', { cache: 'no-store' })
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then(data => {
+        lessons = Array.isArray(data) ? data : [];
+        render();
+      })
+      .catch(err => {
+        document.getElementById('countInfo').textContent = '載入失敗';
+        document.getElementById('lessonList').innerHTML = `
+          <div class="error-box">
+            <strong>無法讀取 lessons.json：</strong>${escapeHtml(err.message)}<br>
+            請檢查 GitHub 上的 <code>lessons.json</code> 格式是否為合法 JSON（最常見原因是新增課程時漏掉或多了逗號）。
+          </div>`;
+      });
+  </script>
+</body>
+</html>
