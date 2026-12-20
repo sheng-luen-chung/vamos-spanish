@@ -1,0 +1,184 @@
+[
+  {
+    "id": "2026-12-20-guantanamera",
+    "date": "2026-12-20",
+    "category": "每日課",
+    "level": "第一級",
+    "title": "形容詞的「位置倒裝」與陰陽性配合",
+    "song": "Guantanamera",
+    "artist": "Celia Cruz / Compay Segundo",
+    "tags": ["形容詞位置", "陰陽性", "月份"],
+    "youtube": [
+      { "label": "Celia Cruz（西英雙語字幕）", "url": "http://www.youtube.com/watch?v=zUs8PIJ2en8" },
+      { "label": "Compay Segundo（西文字幕 Letra）", "url": "http://www.youtube.com/watch?v=VZEtQo87n2I" }
+    ],
+    "grammar": {
+      "summary": "英文習慣「形容詞＋名詞」，西班牙文則通常把描述特質、顏色的形容詞放在名詞後面，而且字尾必須跟著陰陽性與單複數變形。",
+      "tip": "先說主角（名詞），再把特色（形容詞）貼在後面，最後檢查字尾有沒有一致（-o 配 -o，-a 配 -a）。",
+      "table": [
+        { "zh": "一位真誠的男人", "en": "a sincere man", "es": "un hombre sincero", "note": "陽性單數 → -o" },
+        { "zh": "一朵白色的玫瑰", "en": "a white rose", "es": "una rosa blanca", "note": "陰性單數 → -a" },
+        { "zh": "真誠的朋友們", "en": "sincere friends", "es": "amigos sinceros", "note": "陽性複數 → -os" },
+        { "zh": "白色的房子們", "en": "white houses", "es": "casas blancas", "note": "陰性複數 → -as" }
+      ]
+    },
+    "lyrics": [
+      { "es": "Yo soy un hombre sincero", "zh": "我是一個真誠的人", "note": "un hombre（陽性）＋ sincero（形容詞放後面）；Yo soy 用 ser 表本質。" },
+      { "es": "Quiero cantar mis versos del alma", "zh": "我想要唱出我靈魂裡的詩句", "note": "Quiero + 原形動詞 = I want to...；mis versos（複數所有格）。" },
+      { "es": "Cultivo una rosa blanca", "zh": "我種植一朵白色的玫瑰", "note": "una rosa（陰性）＋ blanca（形容詞配合陰性改 -a）。" },
+      { "es": "En junio como en enero", "zh": "在六月，就如同在一月一樣", "note": "西文月份不用大寫，前面固定用介系詞 en（= in）。" },
+      { "es": "Para el amigo sincero, que me da su mano franca", "zh": "獻給那位真誠的朋友，他向我伸出坦誠的手", "note": "mano（手）是少數 -o 結尾的陰性名詞，所以配 franca。" }
+    ],
+    "quiz": [
+      { "q": "【填空】一間白色的房子（casa 陰性；blanco 白色）：Una ______ ______.", "a": "casa blanca", "note": "名詞在前，形容詞放後面並配合陰性改為 blanca。" },
+      { "q": "【複數變化】兩位真誠的朋友：Dos ______ ______.", "a": "amigos sinceros", "note": "名詞和形容詞都要一起加上 -s。" },
+      { "q": "【陷阱題】一隻乾淨的手（limpio）：una mano limpio 還是 una mano limpia？", "a": "una mano limpia", "note": "mano 是陰性名詞，形容詞要配合陰性變 limpia。" },
+      { "q": "【月份】我的生日在十二月：Mi cumpleaños es ______ diciembre.", "a": "en", "note": "月份前面固定用 en，與英文 in December 相同。" }
+    ]
+  },
+  {
+    "id": "2026-12-19-123",
+    "date": "2026-12-19",
+    "category": "每日課",
+    "level": "第二級",
+    "title": "gustar（喜歡）的「主客反轉」邏輯",
+    "song": "1, 2, 3",
+    "artist": "Sofía Reyes & Jason Derulo",
+    "tags": ["gustar", "數字", "所有格"],
+    "youtube": [
+      { "label": "官方歌詞版（西英字幕）", "url": "http://www.youtube.com/watch?v=GSG7xkHFQ1E" },
+      { "label": "官方 MV", "url": "http://www.youtube.com/watch?v=p03TIGqEc8o" }
+    ],
+    "grammar": {
+      "summary": "英文是「我喜歡它」，西文 gustar 概念比較像「它討我喜歡（to please）」，所以動詞要看後面「被喜歡的東西或人」來決定變化。",
+      "tip": "單數名詞或動作一律用 gusta，複數名詞用 gustan，喜歡「你」則是 me gustas。",
+      "table": [
+        { "zh": "我喜歡音樂 / 跳舞", "en": "I like music / to dance.", "es": "Me gusta la música / bailar.", "note": "單數或動作 → gusta" },
+        { "zh": "我喜歡這些歌", "en": "I like the songs.", "es": "Me gustan las canciones.", "note": "複數名詞 → gustan" },
+        { "zh": "我喜歡你", "en": "I like you.", "es": "Me gustas (tú).", "note": "主詞是你（tú）→ gustas" }
+      ]
+    },
+    "lyrics": [
+      { "es": "Parece que hoy me gustas un poco más", "zh": "看來今天我又更喜歡你一點了", "note": "me gustas = I like you；hoy = today；un poco más = a little more。" },
+      { "es": "Después hablamos / Después bailamos", "zh": "之後我們再聊／之後我們再跳舞", "note": "-ar 規則動詞的「我們（nosotros）」變化，字尾固定 -amos。" },
+      { "es": "Oh, un, dos, tres, un, dos, tres", "zh": "喔，一、二、三", "note": "口語數數或陽性名詞前，uno 常簡化成 un（如 un beso）。" },
+      { "es": "Si te doy un beso, ya estás a mis pies", "zh": "如果我給你一個吻，你就已經拜倒在我腳下", "note": "mis pies（我的雙腳，複數所有格用 mis）；estás 用 estar 表位置。" },
+      { "es": "Baby, mi nombre es Jason Derulo", "zh": "寶貝，我的名字是 Jason Derulo", "note": "介紹名字屬於本質，用 ser 的第三人稱單數 es。" }
+    ],
+    "quiz": [
+      { "q": "【填空】我喜歡西班牙文歌曲（複數）：Me ______ las canciones en español.", "a": "gustan", "note": "las canciones 是複數，動詞要用 gustan。" },
+      { "q": "【翻譯】你喜歡跳舞嗎？（bailar）：¿______ ______ bailar?", "a": "Te gusta", "note": "問「你」用 Te，對象是動作視同單數用 gusta。" },
+      { "q": "【所有格】我的父母（padres，複數）：mi padres 還是 mis padres？", "a": "mis padres", "note": "名詞複數時，所有格 mi 要加 -s 變 mis。" },
+      { "q": "【動詞變化】今天我們一起吃飯（comer）：Hoy ______ juntos.", "a": "comemos", "note": "-er 結尾規則動詞的「我們」變化是 -emos。" }
+    ]
+  },
+  {
+    "id": "2026-12-18-quizas",
+    "date": "2026-12-18",
+    "category": "每日課",
+    "level": "第一級",
+    "title": "人稱受詞（me / te）語序大逆轉＋疑問詞",
+    "song": "Quizás, Quizás, Quizás",
+    "artist": "Andrea Bocelli ft. Jennifer Lopez / Nat King Cole",
+    "tags": ["受詞語序", "疑問詞", "規則動詞"],
+    "youtube": [
+      { "label": "Andrea Bocelli & J.Lo（西文字幕）", "url": "http://www.youtube.com/watch?v=kvFrWXi1OtI" },
+      { "label": "Nat King Cole（經典歌詞版）", "url": "http://www.youtube.com/watch?v=FW0p6vMKnXk" }
+    ],
+    "grammar": {
+      "summary": "英文是「動詞＋受詞（ask you）」，西班牙文遇到 me / te 這類人稱受詞代名詞時，習慣搬到變化過的動詞正前方（te pregunto）。",
+      "tip": "把 me（我）和 te（你）想成小磁鐵，會自動吸在變化過的動詞前面。",
+      "table": [
+        { "zh": "我問你", "en": "I ask you.", "es": "Te pregunto.", "note": "te（你）＋ pregunto（我問）" },
+        { "zh": "你回答我", "en": "You answer me.", "es": "Me respondes.", "note": "me（我）＋ respondes（你答）" },
+        { "zh": "我想念你", "en": "I miss you.", "es": "Te extraño.", "note": "te（你）＋ extraño（我想念）" }
+      ]
+    },
+    "lyrics": [
+      { "es": "Siempre que te pregunto", "zh": "每當我問你的時候", "note": "te pregunto = I ask you；siempre que = whenever。" },
+      { "es": "Que cuándo, cómo y dónde", "zh": "問你什麼時候、怎麼樣、以及在哪裡", "note": "三個超實用疑問詞：cuándo（何時）、cómo（如何）、dónde（何處）。" },
+      { "es": "Tú siempre me respondes", "zh": "你總是回答我", "note": "me respondes = you answer me；-er 動詞 tú 變化為 -es。" },
+      { "es": "Quizás, quizás, quizás", "zh": "也許、也許、也許", "note": "quizás = perhaps / maybe。" },
+      { "es": "Y así pasan los días", "zh": "日子就這樣一天天過去", "note": "día 雖是 -a 結尾卻是陽性名詞，所以複數冠詞用 los。" }
+    ],
+    "quiz": [
+      { "q": "【語序】我回答你（responder）：______ ______.", "a": "Te respondo.", "note": "受詞 te 放動詞前，responder 的「我」變化為 respondo。" },
+      { "q": "【疑問詞】餐廳在哪裡？¿______ está el restaurante?", "a": "Dónde", "note": "問地點用 Dónde。" },
+      { "q": "【動詞變化】你問我（preguntar）：Tú me ______.", "a": "preguntas", "note": "-ar 動詞的「你」變化字尾為 -as。" },
+      { "q": "【陷阱題】早安是 Buenos días 還是 Buenas días？", "a": "Buenos días", "note": "día 是陽性名詞，所以形容詞配陽性複數 Buenos。" }
+    ]
+  },
+  {
+    "id": "2026-12-17-el-mismo-sol",
+    "date": "2026-12-17",
+    "category": "每日課",
+    "level": "第一級",
+    "title": "ser、estar 與 hay 的黃金區分",
+    "song": "El Mismo Sol",
+    "artist": "Álvaro Soler",
+    "tags": ["ser/estar", "hay", "雙重否定"],
+    "youtube": [
+      { "label": "官方歌詞版（Lyrics）", "url": "http://www.youtube.com/watch?v=tiVG-8aZTVI" },
+      { "label": "官方 MV", "url": "http://www.youtube.com/watch?v=aNHwNreDp3A" }
+    ],
+    "grammar": {
+      "summary": "英文幾乎全用 Be 動詞搞定，西班牙文則細分為 ser（本質）、estar（位置與狀態）與 hay（某處有某物，對應 there is/are）。",
+      "tip": "「是什麼」用 ser；「在哪裡/狀態」用 estar；「有沒有」無腦用 hay（永不變形）。",
+      "table": [
+        { "zh": "這一點都不奇怪", "en": "It is not weird at all.", "es": "No es nada raro.", "note": "本質特徵 → ser（es）" },
+        { "zh": "我們大家都在這裡", "en": "We are all here.", "es": "Aquí todos estamos.", "note": "所在位置 → estar（estamos）" },
+        { "zh": "沒有國界", "en": "There are no borders.", "es": "No hay fronteras.", "note": "存在與否 → hay（不分單複數）" }
+      ]
+    },
+    "lyrics": [
+      { "es": "No es nada raro", "zh": "這一點都不奇怪", "note": "西文愛雙重否定：No + nada = 一點也不；es 表本質。" },
+      { "es": "No hay fronteras", "zh": "沒有國界", "note": "No hay = There are no...，不管後面單複數都用 hay。" },
+      { "es": "Ahora nos vamos", "zh": "現在我們出發吧", "note": "ahora = now；irse（nos vamos）為反身動詞，表動身出發。" },
+      { "es": "Sí, juntos celebramos", "zh": "是的，我們一起慶祝", "note": "juntos = together；celebramos 為 -ar 動詞「我們」變化。" },
+      { "es": "Aquí todos estamos bajo el mismo sol", "zh": "在這裡，我們大家都在同一片陽光下", "note": "estamos 表位置；bajo = under；el mismo sol = 同一個太陽。" }
+    ],
+    "quiz": [
+      { "q": "【三選一】這座城市有很多餐廳：En esta ciudad ______ muchos restaurantes.", "a": "hay", "note": "對應 there are，無腦用 hay。" },
+      { "q": "【三選一】我的家在台北：Mi casa ______ en Taipéi.", "a": "está", "note": "描述位置一律用 estar，第三人稱單數為 está。" },
+      { "q": "【否定句】沒有問題：______ ______ problema.", "a": "No hay", "note": "No hay problema = No problem，超實用日常句。" },
+      { "q": "【動詞變化】我們說西班牙文（hablar）：______ español.", "a": "Hablamos", "note": "-ar 動詞「我們」變化去掉 -ar 加 -amos。" }
+    ]
+  },
+  {
+    "id": "2026-12-16-besame-mucho",
+    "date": "2026-12-16",
+    "category": "每日課",
+    "level": "第一級",
+    "title": "用 tener（擁有）表達狀態與感受",
+    "song": "Bésame Mucho",
+    "artist": "Andrea Bocelli",
+    "tags": ["tener", "quiero", "受詞黏字尾"],
+    "youtube": [
+      { "label": "Andrea Bocelli（西英雙語字幕）", "url": "http://www.youtube.com/watch?v=83lnl6hOmUw" },
+      { "label": "2006 經典現場版", "url": "http://www.youtube.com/watch?v=fTxcrjBGves" }
+    ],
+    "grammar": {
+      "summary": "英文描述飢餓、害怕、冷熱或年齡用「Be 動詞＋形容詞」，西班牙文習慣用「tener（擁有）＋名詞」。",
+      "tip": "記住前三個最常用的變化：Yo tengo（我有）、Tú tienes（你有）、Él/Ella tiene（他/她有），主詞常可省略。",
+      "table": [
+        { "zh": "我很害怕", "en": "I am afraid.", "es": "Tengo miedo.", "note": "字面：我擁有恐懼" },
+        { "zh": "我餓了", "en": "I am hungry.", "es": "Tengo hambre.", "note": "第一冊點餐必備" },
+        { "zh": "我口渴了", "en": "I am thirsty.", "es": "Tengo sed.", "note": "第一冊點餐必備" },
+        { "zh": "我有兩個兄弟", "en": "I have two brothers.", "es": "Tengo dos hermanos.", "note": "第二冊聊家人，與英文同邏輯" }
+      ]
+    },
+    "lyrics": [
+      { "es": "Bésame, bésame mucho", "zh": "吻我，深深地吻我", "note": "bésame = 命令式「親我」（先當固定片語記）；mucho = a lot。" },
+      { "es": "Como si fuera esta noche la última vez", "zh": "彷彿今晚是最後一次", "note": "esta noche = 今晚；como si fuera = 彷彿是（虛擬式先白話記）。" },
+      { "es": "Que tengo miedo a perderte", "zh": "因為我害怕失去你", "note": "tengo miedo = 我害怕；perderte = perder（失去）＋ te（你）。" },
+      { "es": "Quiero tenerte muy cerca", "zh": "我想要把你留在身邊很近的地方", "note": "Quiero + 原形動詞 = I want to...；muy cerca = 很近。" },
+      { "es": "Mirarme en tus ojos, verte junto a mí", "zh": "在你的眼裡看見自己，看見你在我身旁", "note": "tus ojos = 你的眼睛（複數所有格）；verte = 看見你。" }
+    ],
+    "quiz": [
+      { "q": "【填空】我餓了，我想點水：______ hambre, quiero agua.", "a": "Tengo", "note": "主詞是「我」，tener 變化為 tengo。" },
+      { "q": "【翻譯】用 tener 把 I am afraid. 翻成西班牙文。", "a": "Tengo miedo.", "note": "不要直譯英文 Be 動詞，要用 tengo + 名詞 miedo。" },
+      { "q": "【組裝】我想要看見你（ver）：Quiero ______.", "a": "verte", "note": "Quiero 接原形動詞 ver，再把受詞 te 黏在字尾。" },
+      { "q": "【所有格】你的朋友們（amigos）：tu amigos 還是 tus amigos？", "a": "tus amigos", "note": "名詞複數時，tu 要加 -s 變成 tus。" }
+    ]
+  }
+]
